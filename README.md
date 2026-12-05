@@ -1,1 +1,1 @@
-# datascience_praticls
+# datascience_practicals
